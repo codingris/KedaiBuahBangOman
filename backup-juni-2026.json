@@ -1,0 +1,208 @@
+{
+  "stok": [
+    { "id": "p1", "nama": "Mangga", "stok": 10, "satuan": "kg", "hargaBeli": 9000, "hargaJual": 25000, "warna": "bg-orange-50 border-orange-200 text-orange-800" },
+    { "id": "p2", "nama": "Semangka", "stok": 15, "satuan": "kg", "hargaBeli": 12000, "hargaJual": 18000, "warna": "bg-red-50 border-red-200 text-red-800" },
+    { "id": "p3", "nama": "Melon", "stok": 12, "satuan": "kg", "hargaBeli": 14000, "hargaJual": 20000, "warna": "bg-green-50 border-green-200 text-green-800" },
+    { "id": "p4", "nama": "Pepaya Bangkok", "stok": 8, "satuan": "kg", "hargaBeli": 5500, "hargaJual": 13000, "warna": "bg-amber-50 border-amber-200 text-amber-800" },
+    { "id": "p5", "nama": "Pir Century", "stok": 20, "satuan": "kg", "hargaBeli": 15000, "hargaJual": 30000, "warna": "bg-yellow-50 border-yellow-100 text-yellow-800" },
+    { "id": "p6", "nama": "Pepaya California", "stok": 10, "satuan": "kg", "hargaBeli": 13000, "hargaJual": 17000, "warna": "bg-yellow-50 border-yellow-200 text-yellow-800" },
+    { "id": "p7", "nama": "Jambu Kristal", "stok": 15, "satuan": "kg", "hargaBeli": 21000, "hargaJual": 30000, "warna": "bg-emerald-50 border-emerald-200 text-emerald-800" },
+    { "id": "p8", "nama": "Nanas", "stok": 10, "satuan": "buah", "hargaBeli": 5000, "hargaJual": 12000, "warna": "bg-yellow-50 border-yellow-300 text-amber-900" },
+    { "id": "p9", "nama": "Jeruk Santang", "stok": 10, "satuan": "kg", "hargaBeli": 35000, "hargaJual": 45000, "warna": "bg-orange-100 border-orange-300 text-orange-900" },
+    { "id": "p10", "nama": "Jeruk Wogan", "stok": 15, "satuan": "kg", "hargaBeli": 35000, "hargaJual": 45000, "warna": "bg-orange-50 border-orange-200 text-orange-700" },
+    { "id": "p11", "nama": "Jeruk Medan", "stok": 15, "satuan": "kg", "hargaBeli": 25000, "hargaJual": 35000, "warna": "bg-yellow-50 border-orange-200 text-orange-800" },
+    { "id": "p12", "nama": "Pisang Sun Pride", "stok": 10, "satuan": "kg", "hargaBeli": 9000, "hargaJual": 18000, "warna": "bg-yellow-100 border-yellow-300 text-yellow-900" },
+    { "id": "p13", "nama": "Pisang Ambon", "stok": 5, "satuan": "sisir", "hargaBeli": 25000, "hargaJual": 35000, "warna": "bg-lime-50 border-lime-200 text-lime-900" },
+    { "id": "p14", "nama": "Apel Fuji", "stok": 12, "satuan": "kg", "hargaBeli": 31000, "hargaJual": 45000, "warna": "bg-red-100 border-red-300 text-red-900" },
+    { "id": "p15", "nama": "Kelengkeng", "stok": 10, "satuan": "kg", "hargaBeli": 35000, "hargaJual": 45000, "warna": "bg-stone-100 border-stone-300 text-stone-800" },
+    { "id": "p16", "nama": "Alpukat", "stok": 25, "satuan": "kg", "hargaBeli": 21000, "hargaJual": 30000, "warna": "bg-green-100 border-green-300 text-green-900" },
+    { "id": "p17", "nama": "Anggur Merah", "stok": 10, "satuan": "kg", "hargaBeli": 45000, "hargaJual": 50000, "warna": "bg-purple-100 border-purple-200 text-purple-900" },
+    { "id": "p18", "nama": "Anggur Muscat", "stok": 8, "satuan": "pack", "hargaBeli": 35000, "hargaJual": 50000, "warna": "bg-green-50 border-lime-300 text-green-800" },
+    { "id": "p19", "nama": "Anggur Hijau", "stok": 10, "satuan": "kg", "hargaBeli": 50000, "hargaJual": 60000, "warna": "bg-lime-100 border-lime-200 text-lime-800" },
+    { "id": "p20", "nama": "Buah Naga", "stok": 12, "satuan": "kg", "hargaBeli": 18000, "hargaJual": 25000, "warna": "bg-pink-100 border-pink-300 text-pink-900" },
+    { "id": "p30", "nama": "Dukuh", "stok": 15, "satuan": "kg", "hargaBeli": 12000, "hargaJual": 20000, "warna": "bg-orange-50 border-amber-300 text-amber-800" },
+    { "id": "p21", "nama": "Semangka Potong", "stok": 10, "satuan": "pack", "hargaBeli": 0, "hargaJual": 10000, "warna": "bg-red-50 border-red-200 text-red-700 border-dashed" },
+    { "id": "p22", "nama": "Melon Potong", "stok": 10, "satuan": "pack", "hargaBeli": 0, "hargaJual": 10000, "warna": "bg-green-50 border-green-200 text-green-700 border-dashed" },
+    { "id": "p23", "nama": "Pepaya Potong", "stok": 10, "satuan": "pack", "hargaBeli": 0, "hargaJual": 10000, "warna": "bg-orange-50 border-orange-200 text-orange-700 border-dashed" },
+    { "id": "p24", "nama": "Nanas Potong", "stok": 10, "satuan": "pack", "hargaBeli": 0, "hargaJual": 15000, "warna": "bg-yellow-50 border-yellow-200 text-yellow-700 border-dashed" },
+    { "id": "p25", "nama": "Mangga Potong", "stok": 10, "satuan": "pack", "hargaBeli": 0, "hargaJual": 15000, "warna": "bg-amber-50 border-amber-200 text-amber-700 border-dashed" },
+    { "id": "p26", "nama": "Buah Naga Potong", "stok": 10, "satuan": "pack", "hargaBeli": 0, "hargaJual": 15000, "warna": "bg-pink-50 border-pink-200 text-pink-700 border-dashed" },
+    { "id": "p27", "nama": "Es Teler", "stok": 20, "satuan": "cup", "hargaBeli": 0, "hargaJual": 10000, "warna": "bg-sky-50 border-sky-200 text-sky-800" },
+    { "id": "p28", "nama": "Air Mineral", "stok": 24, "satuan": "botol", "hargaBeli": 2000, "hargaJual": 3000, "warna": "bg-blue-50 border-blue-200 text-blue-800" },
+    { "id": "p29", "nama": "Teh Botol Sosro 450ml", "stok": 24, "satuan": "botol", "hargaBeli": 5000, "hargaJual": 7000, "warna": "bg-red-50 border-red-200 text-red-800" },
+    { "id": "p31", "nama": "Mangga Harumanis", "stok": 15, "satuan": "kg", "hargaBeli": 13000, "hargaJual": 30000, "warna": "bg-orange-50" },
+    { "id": "p32", "nama": "Jus mangga", "stok": 20, "satuan": "cup", "hargaBeli": 8000, "hargaJual": 15000, "warna": "bg-yellow-50" }
+  ],
+  "transaksi": [
+    {
+      "id": "tx_0606_1",
+      "tanggalRaw": "2026-06-06",
+      "jenis": "pemasukan",
+      "metode": "Cash",
+      "keterangan": "Jeruk Wogan x1, Pir Century x1.74, Alpukat x1.8, Alpukat x0.74, Mangga Harumanis x1.23, Alpukat x0.8, Mangga Harumanis x1.54, Jeruk Wogan x0.54",
+      "jumlah": 287000,
+      "profitEstimasi": 113330,
+      "itemsMeta": [
+        { "buahId": "p10", "nama": "Jeruk Wogan", "qty": 1, "satuan": "kg", "subtotal": 45000, "hargaBeliAsli": 35000, "satuanAsliGudang": "kg", "modalCalculated": 35000 },
+        { "buahId": "p5", "nama": "Pir Century", "qty": 1.74, "satuan": "kg", "subtotal": 52200, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 26100 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 1.8, "satuan": "kg", "subtotal": 54000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 37800 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 740, "satuan": "gram", "subtotal": 22200, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 15540 },
+        { "buahId": "p31", "nama": "Mangga Harumanis", "qty": 1.23, "satuan": "kg", "subtotal": 36900, "hargaBeliAsli": 13000, "satuanAsliGudang": "kg", "modalCalculated": 15990 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 800, "satuan": "gram", "subtotal": 24000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 16800 },
+        { "buahId": "p31", "nama": "Mangga Harumanis", "qty": 1.54, "satuan": "kg", "subtotal": 46200, "hargaBeliAsli": 13000, "satuanAsliGudang": "kg", "modalCalculated": 20020 },
+        { "buahId": "p10", "nama": "Jeruk Wogan", "qty": 540, "satuan": "gram", "subtotal": 24300, "hargaBeliAsli": 35000, "satuanAsliGudang": "kg", "modalCalculated": 18900 }
+      ]
+    },
+    {
+      "id": "tx_0606_2",
+      "tanggalRaw": "2026-06-06",
+      "jenis": "pemasukan",
+      "metode": "QRIS",
+      "keterangan": "Jus mangga x2, Mangga Harumanis x0.5, Alpukat x0.243, Mangga Harumanis x0.49, Alpukat x0.24, Jeruk Wogan x0.48",
+      "jumlah": 128500,
+      "profitEstimasi": 35781,
+      "itemsMeta": [
+        { "buahId": "p32", "nama": "Jus mangga", "qty": 2, "satuan": "cup", "subtotal": 30000, "hargaBeliAsli": 8000, "satuanAsliGudang": "cup", "modalCalculated": 16000 },
+        { "buahId": "p31", "nama": "Mangga Harumanis", "qty": 500, "satuan": "gram", "subtotal": 15000, "hargaBeliAsli": 13000, "satuanAsliGudang": "kg", "modalCalculated": 6500 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 243, "satuan": "gram", "subtotal": 8500, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 5103 },
+        { "buahId": "p31", "nama": "Mangga Harumanis", "qty": 490, "satuan": "gram", "subtotal": 15000, "hargaBeliAsli": 13000, "satuanAsliGudang": "kg", "modalCalculated": 6370 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 240, "satuan": "gram", "subtotal": 8000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 5040 },
+        { "buahId": "p10", "nama": "Jeruk Wogan", "qty": 480, "satuan": "gram", "subtotal": 22000, "hargaBeliAsli": 35000, "satuanAsliGudang": "kg", "modalCalculated": 16800 }
+      ]
+    },
+    {
+      "id": "tx_0505_1",
+      "tanggalRaw": "2026-06-05",
+      "jenis": "pemasukan",
+      "metode": "Cash",
+      "keterangan": "Pir Century x905g, Alpukat x440g, Mangga Harumanis x1.33, Jambu Kristal x334g, Pir Century x1.17, Alpukat x1.03, Pepaya Potong x1",
+      "jumlah": 173000,
+      "profitEstimasi": 77111,
+      "itemsMeta": [
+        { "buahId": "p5", "nama": "Pir Century", "qty": 905, "satuan": "gram", "subtotal": 27000, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 13575 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 440, "satuan": "gram", "subtotal": 15000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 9240 },
+        { "buahId": "p31", "nama": "Mangga Harumanis", "qty": 1.33, "satuan": "kg", "subtotal": 40000, "hargaBeliAsli": 13000, "satuanAsliGudang": "kg", "modalCalculated": 17290 },
+        { "buahId": "p7", "nama": "Jambu Kristal", "qty": 334, "satuan": "gram", "subtotal": 10000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 7014 },
+        { "buahId": "p5", "nama": "Pir Century", "qty": 1.17, "satuan": "kg", "subtotal": 35000, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 17550 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 1.03, "satuan": "kg", "subtotal": 36000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 21630 },
+        { "buahId": "p23", "nama": "Pepaya Potong", "qty": 1, "satuan": "pack", "subtotal": 10000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 }
+      ]
+    },
+    {
+      "id": "tx_0404_1",
+      "tanggalRaw": "2026-06-04",
+      "jenis": "pemasukan",
+      "metode": "Cash",
+      "keterangan": "Nanas x1, Pir Century x1.08, Alpukat x1.06, Alpukat x1.065",
+      "jumlah": 118000,
+      "profitEstimasi": 53299,
+      "itemsMeta": [
+        { "buahId": "p8", "nama": "Nanas", "qty": 1, "satuan": "buah", "subtotal": 12000, "hargaBeliAsli": 5000, "satuanAsliGudang": "buah", "modalCalculated": 5000 },
+        { "buahId": "p5", "nama": "Pir Century", "qty": 1.08, "satuan": "kg", "subtotal": 32000, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 16200 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 1.06, "satuan": "kg", "subtotal": 37000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 22260 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 1.065, "satuan": "kg", "subtotal": 37000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 22365 }
+      ]
+    },
+    {
+      "id": "tx_0404_2",
+      "tanggalRaw": "2026-06-04",
+      "jenis": "pemasukan",
+      "metode": "QRIS",
+      "keterangan": "Pir Century x650g, Alpukat x1.12, Pir Century x700g, Alpukat x1.29, Melon Potong x2, Pepaya Potong x1, Mangga Potong x1, Pepaya Potong x1",
+      "jumlah": 179550,
+      "profitEstimasi": 98446,
+      "itemsMeta": [
+        { "buahId": "p5", "nama": "Pir Century", "qty": 650, "satuan": "gram", "subtotal": 19500, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 9750 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 1.12, "satuan": "kg", "subtotal": 39000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 23520 },
+        { "buahId": "p5", "nama": "Pir Century", "qty": 700, "satuan": "gram", "subtotal": 21000, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 10500 },
+        { "buahId": "p16", "nama": "Alpukat", "qty": 1.29, "satuan": "kg", "subtotal": 45050, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 27090 },
+        { "buahId": "p22", "nama": "Melon Potong", "qty": 2, "satuan": "pack", "subtotal": 20000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 },
+        { "buahId": "p23", "nama": "Pepaya Potong", "qty": 1, "satuan": "pack", "subtotal": 10000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 },
+        { "buahId": "p25", "nama": "Mangga Potong", "qty": 1, "satuan": "pack", "subtotal": 15000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 },
+        { "buahId": "p23", "nama": "Pepaya Potong", "qty": 1, "satuan": "pack", "subtotal": 10000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 }
+      ]
+    },
+    {
+      "id": "tx_0303_1",
+      "tanggalRaw": "2026-06-03",
+      "jenis": "pemasukan",
+      "metode": "Cash",
+      "keterangan": "Jeruk Wogan x1, Mangga Harumanis x1, Jeruk Wogan x400g, Mangga Harumanis x534g",
+      "jumlah": 109000,
+      "profitEstimasi": 33788,
+      "itemsMeta": [
+        { "buahId": "p10", "nama": "Jeruk Wogan", "qty": 1, "satuan": "kg", "subtotal": 45000, "hargaBeliAsli": 35000, "satuanAsliGudang": "kg", "modalCalculated": 35000 },
+        { "buahId": "p31", "nama": "Mangga Harumanis", "qty": 1, "satuan": "kg", "subtotal": 30000, "hargaBeliAsli": 13000, "satuanAsliGudang": "kg", "modalCalculated": 13000 },
+        { "buahId": "p10", "nama": "Jeruk Wogan", "qty": 400, "satuan": "gram", "subtotal": 18000, "hargaBeliAsli": 35000, "satuanAsliGudang": "kg", "modalCalculated": 14000 },
+        { "buahId": "p31", "nama": "Mangga Harumanis", "qty": 534, "satuan": "gram", "subtotal": 16000, "hargaBeliAsli": 13000, "satuanAsliGudang": "kg", "modalCalculated": 6942 }
+      ]
+    },
+    {
+      "id": "tx_0202_1",
+      "tanggalRaw": "2026-06-02",
+      "jenis": "pemasukan",
+      "metode": "Cash",
+      "keterangan": "Nanas x2, Pir Century x1, Jambu Kristal x745g, Nanas x2",
+      "jumlah": 102000,
+      "profitEstimasi": 49355,
+      "itemsMeta": [
+        { "buahId": "p8", "nama": "Nanas", "qty": 2, "satuan": "buah", "subtotal": 24000, "hargaBeliAsli": 5000, "satuanAsliGudang": "buah", "modalCalculated": 10000 },
+        { "buahId": "p5", "nama": "Pir Century", "qty": 1, "satuan": "kg", "subtotal": 30000, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 15000 },
+        { "buahId": "p7", "nama": "Jambu Kristal", "qty": 745, "satuan": "gram", "subtotal": 24000, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 15645 },
+        { "buahId": "p8", "nama": "Nanas", "qty": 2, "satuan": "buah", "subtotal": 24000, "hargaBeliAsli": 5000, "satuanAsliGudang": "buah", "modalCalculated": 10000 }
+      ]
+    },
+    {
+      "id": "tx_0202_2",
+      "tanggalRaw": "2026-06-02",
+      "jenis": "pemasukan",
+      "metode": "via Mamah",
+      "keterangan": "Jambu Kristal x1.45",
+      "jumlah": 43500,
+      "profitEstimasi": 13050,
+      "itemsMeta": [
+        { "buahId": "p7", "nama": "Jambu Kristal", "qty": 1.45, "satuan": "kg", "subtotal": 43500, "hargaBeliAsli": 21000, "satuanAsliGudang": "kg", "modalCalculated": 30450 }
+      ]
+    },
+    {
+      "id": "tx_0202_3",
+      "tanggalRaw": "2026-06-02",
+      "jenis": "pemasukan",
+      "metode": "QRIS",
+      "keterangan": "Es Teler x2, Pepaya Potong x1, Mangga Potong x1, Pir Century x1.2, Pir Century x2.24, Mangga Potong x2, Melon Potong x1",
+      "jumlah": 196000,
+      "profitEstimasi": 116400,
+      "itemsMeta": [
+        { "buahId": "p27", "nama": "Es Teler", "qty": 2, "satuan": "cup", "subtotal": 20000, "hargaBeliAsli": 0, "satuanAsliGudang": "cup", "modalCalculated": 0 },
+        { "buahId": "p23", "nama": "Pepaya Potong", "qty": 1, "satuan": "pack", "subtotal": 10000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 },
+        { "buahId": "p25", "nama": "Mangga Potong", "qty": 1, "satuan": "pack", "subtotal": 15000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 },
+        { "buahId": "p5", "nama": "Pir Century", "qty": 1.2, "satuan": "kg", "subtotal": 36000, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 18000 },
+        { "buahId": "p5", "nama": "Pir Century", "qty": 2.24, "satuan": "kg", "subtotal": 67000, "hargaBeliAsli": 15000, "satuanAsliGudang": "kg", "modalCalculated": 33600 },
+        { "buahId": "p25", "nama": "Mangga Potong", "qty": 2, "satuan": "pack", "subtotal": 30000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 },
+        { "buahId": "p22", "nama": "Melon Potong", "qty": 1, "satuan": "pack", "subtotal": 10000, "hargaBeliAsli": 0, "satuanAsliGudang": "pack", "modalCalculated": 0 }
+      ]
+    },
+    {
+      "id": "tx_0202_expense",
+      "tanggalRaw": "2026-06-02",
+      "jenis": "pengeluaran",
+      "metode": "Cash",
+      "keterangan": "[BIAYA LAINNYA] Es batu kristal",
+      "jumlah": 10000,
+      "profitEstimasi": 0,
+      "itemsMeta": []
+    },
+    {
+      "id": "tx_0101_1",
+      "tanggalRaw": "2026-06-01",
+      "jenis": "pemasukan",
+      "metode": "Cash",
+      "keterangan": "Nanas x1",
+      "jumlah": 12000,
+      "profitEstimasi": 7000,
+      "itemsMeta": [
+        { "buahId": "p8", "nama": "Nanas", "qty": 1, "satuan": "buah", "subtotal": 12000, "hargaBeliAsli": 5000, "satuanAsliGudang": "buah", "modalCalculated": 5000 }
+      ]
+    }
+  ]
+}
